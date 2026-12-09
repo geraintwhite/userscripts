@@ -229,8 +229,8 @@
             }
         }
 
-        if (document.querySelector('.MarkAsReadButton')) {
-            const actions = document.querySelector('.MarkAsReadButton').parentNode;
+        if (document.querySelector('.BaseMarkAsReadButton')) {
+            const actions = document.querySelector('.BaseMarkAsReadButton').parentNode.parentNode;
             if (actions && !actions.querySelector('img')) {
                 actions.insertBefore(
                     createButton((e) =>
